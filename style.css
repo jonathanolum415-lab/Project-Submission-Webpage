@@ -1,0 +1,10 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.cursor-pointer {
+    cursor: pointer;
+}
+.card {
+    border:none;
+    border-radius: 10px;
+}
